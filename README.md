@@ -1,5 +1,9 @@
 # hash_cracker
 
+> ## ⚠️ Responsible use
+> This tool is provided for **education, research, and authorized security testing only**. Use it **only** on systems, networks, and accounts you own or have explicit written permission to test. Unauthorized use may be illegal. You are responsible for complying with all applicable laws; the author assumes no liability for misuse.
+
+
 # 🔓 Hash Cracker (MD5/SHA1)
 
 A brute-force/dictionary-style hash cracker written in Python.  
